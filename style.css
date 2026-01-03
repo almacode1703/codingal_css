@@ -1,0 +1,39 @@
+/* Universal Selector */
+*{
+   list-style-type: none;
+}
+
+/* group Selector */
+ header, footer {
+    color : tomato;
+    font-size: 24px;
+    background-color: black;
+    padding: 1rem;
+    margin:0 auto;
+    text-align: center;
+ }
+
+
+/* ID Selector */
+#h2_style {
+    font-size: 36px;
+    font-family: Helvetica;
+}
+
+/* element Selector */
+h4 {
+    font-style: italic;
+    font-family: 32px;
+    font-weight: 100;
+}
+
+/* Class Selector */
+.h3_style{
+  background-color: orange;
+  letter-spacing: 1rem;
+  max-width:50% ;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 2px 4px 0px 0px lightgray;
+}
